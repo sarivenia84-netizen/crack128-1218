@@ -61,6 +61,9 @@ def rho(n):
 def factor(n):
     a = []
     for p in primes:
+        if p * p > n:
+            a.append(n)
+            return a
         if n % p == 0:
             a.append(p)
             n //= p
